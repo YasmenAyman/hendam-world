@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>home page</title>
+
+	<link async href="css/bootstrap.min.css" rel="stylesheet">
+	<!-- <link async href="css/bootstrap-rtl.min.css" rel="stylesheet"> -->
+    <link async href="css/main.css" rel="stylesheet" media="all">
+    <link defer href="fonts/fontawesome-free-5.0.8/web-fonts-with-css/css/fontawesome-all.min.css" rel="stylesheet" media="all">
+    <link defer href="css/owl.carousel.css" rel="stylesheet" media="all">
+    <link defer href="css/animate.css" rel="stylesheet" media="all">
+    <link href="#" rel="shortcut icon">
+</head>
+<body>
+
+
+
+<header>
+	<div class="top_bar">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-3 col-md-3 col-xs-6">
+					<i class="fa fa-bars clicker fa-2x" onclick="openNav()"></i>
+					<a href="#"><img src="images/logo.png"></a>
+				</div>
+				<div class="col-md-6 col-md-6 col-xs-12 hidden-xs">
+					<form class="search_form">
+						<div class="form-group">
+							<input type="text" name="search" class="form-control" placeholder="search...">
+							<button type="submit"><span class="fa fa-search"></span></button>
+						</div>
+					</form>
+				</div>
+				<div class="col-md-3 col-md-3 col-xs-6">
+					<div class="tools">
+						<div class="dropdown">
+						  <a href="#" class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">
+						  <span class="far fa-user"></span></a>
+						  <ul class="dropdown-menu">
+						    <li><a href="#">sign in</a></li>
+						    <li><a href="#">sign up</a></li>
+						  </ul>
+						</div>
+
+						<div class="dropdown">
+						  <a href="#" class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">
+							  <span class="far fa-heart"></span>
+							  <i>0</i>
+							</a>
+						  <!-- <ul class="dropdown-menu">
+						    <li><a href="#"></a></li>
+						    <li><a href="#"></a></li>
+						  </ul> -->
+						</div>
+
+						<div class="dropdown">
+						  <a href="#" class="btn btn-primary dropdown-toggle" type="button" data-toggle="dropdown">
+							  <span class="fa fa-shopping-cart"></span>
+							  <i>0</i>
+							</a>
+						  <ul class="dropdown-menu">
+						    <li style="text-align: center;">Cart Empty</li>
+						  </ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- end top_bar -->
+
+	<div class="header">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-3 col-sm-2 col-xs-12">
+					<div class="dropdown hidden-xs">
+					  	<a href="#" class="btn_cat dropdown-toggle" type="button" data-toggle="dropdown">
+					  		<i class="fa fa-bars"></i>
+					  		Categories
+						  	<span class="fas fa-caret-down"></span>
+						</a>
+					  	<ul class="dropdown-menu main_dropdown">
+						    <li><a href="#"><img src="images/cat1.png">Women's Fashion</a></li>
+						    <li><a href="#"><img src="images/cat2.png">Men's Fashion</a></li>
+						    <li><a href="#"><img src="images/cat3.png">Phones & Telecom</a></li>
+						    <li><a href="#"><img src="images/cat4.png" style="margin-right: 10px;">Computer, Office & Security</a></li>
+						    <li><a href="#"><img src="images/cat5.png">Jewelry & Watchs</a></li>
+						    <li><a href="#"><img src="images/cat6.png">Furniture</a></li>
+						    <li><a href="#"><img src="images/cat7.png">Bags & Shoes</a></li>
+						    <li><a href="#"><img src="images/cat8.png">Toys , Kids & Babies</a></li>
+						    <li><a href="#"><img src="images/cat9.png">Outdoor Fun & Sports</a></li>
+						    <li><a href="#"><img src="images/cat10.png">Home Improvement & Tools</a></li>
+						    <li><a href="#"><img src="images/cat11.png">Beauty, Health & Hair</a></li>
+					  	</ul>
+					</div>
+				</div>
+
+				<div class="col-md-9 col-sm-10 col-xs-12">
+					<nav class="navbar navbar-default overlay" id="myNav">
+
+						<form class="search_form hidden-lg hidden-md hidden-sm">
+							<div class="form-group">
+								<input type="text" name="search" class="form-control" placeholder="search...">
+								<button type="submit"><span class="fa fa-search"></span></button>
+							</div>
+						</form>
+
+						<div class="dropdown hidden-lg hidden-md hidden-sm">
+						  	<a href="#" class="btn_cat dropdown-toggle" type="button" data-toggle="dropdown">
+						  		<i class="fa fa-bars"></i>
+						  		Categories
+							  	<span class="fas fa-caret-down"></span>
+							</a>
+						  	<ul class="dropdown-menu main_dropdown">
+							    <li><a href="#"><img src="images/cat1.png">Women's Fashion</a></li>
+							    <li><a href="#"><img src="images/cat2.png">Men's Fashion</a></li>
+							    <li><a href="#"><img src="images/cat3.png">Phones & Telecom</a></li>
+							    <li><a href="#"><img src="images/cat4.png" style="margin-right: 10px;">Computer, Office & Security</a></li>
+							    <li><a href="#"><img src="images/cat5.png">Jewelry & Watchs</a></li>
+							    <li><a href="#"><img src="images/cat6.png">Furniture</a></li>
+							    <li><a href="#"><img src="images/cat7.png">Bags & Shoes</a></li>
+							    <li><a href="#"><img src="images/cat8.png">Toys , Kids & Babies</a></li>
+							    <li><a href="#"><img src="images/cat9.png">Outdoor Fun & Sports</a></li>
+							    <li><a href="#"><img src="images/cat10.png">Home Improvement & Tools</a></li>
+							    <li><a href="#"><img src="images/cat11.png">Beauty, Health & Hair</a></li>
+						  	</ul>
+						</div>
+
+                        <ul class="nav navbar-nav overlay-content">
+                            <li><a href="#">Home</a></li>
+                            <li>
+                            	<div class="dropdown" style="margin-top: -1px;">
+								  <a href="#" class="dropdown-toggle" data-toggle="dropdown">All Brands<span class="fas fa-caret-down"></span></a>
+								  <ul class="dropdown-menu">
+								    <li><a href="#">brand1</a></li>
+								    <li><a href="#">brand2</a></li>
+								  </ul>
+								</div>
+							</li>
+                            <li><a href="#">Dissounted Products</a></li>
+                            <li><a href="#">All Sellers</a></li>
+                            <li>
+                            	<div class="dropdown" style="margin-top: -1px;">
+								  <a href="#" class="dropdown-toggle" data-toggle="dropdown">Seller Zone<span class="fas fa-caret-down"></span></a>
+								  <ul class="dropdown-menu">
+								    <li><a href="#">Become a Seller</a></li>
+								    <li><a href="#">Seller login</a></li>
+								  </ul>
+								</div>
+							</li>
+							<li>
+                            	<div class="dropdown">
+								  <a href="#" class="btn dropdown-toggle" type="button" data-toggle="dropdown"><img src="images/en_flag.png">English<span class="fas fa-caret-down"></span></a>
+								  <ul class="dropdown-menu">
+								    <li><a href="#"><img src="images/en_flag.png">EN</a></li>
+								    <li><a href="#"><img src="images/ar_flag.png">AR</a></li>
+								  </ul>
+								</div>
+							</li>
+                        </ul>
+                    </nav>
+                    <div id="body-overlay"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</header>
+<!-- end header -->
+
+<section class="hero">
+	<div class="main_slider">
+		<div class="item">
+			<div class="slider_block">
+				<img src="images/bg1.png">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-4 col-sm-6 col-xs-12">
+							<span>New!</span>
+							<h1>Favorite Collection</h1>
+							<p>
+								A healthier you from the inside out. We’ve sourced the cleanest ingredients to create a line of clean skin care treatments that leave you feeling your
+							</p>
+							<a href="#">Shop Now</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="item">
+			<div class="slider_block">
+				<img src="images/bg2.png">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-4 col-sm-6 col-xs-12">
+							<span>New!</span>
+							<h1>Favorite Collection</h1>
+							<p>
+								A healthier you from the inside out. We’ve sourced the cleanest ingredients to create a line of clean skin care treatments that leave you feeling your
+							</p>
+							<a href="#">Shop Now</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="item">
+			<div class="slider_block">
+				<img src="images/bg3.png">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-4 col-sm-6 col-xs-12">
+							<span>New!</span>
+							<h1>Favorite Collection</h1>
+							<p>
+								A healthier you from the inside out. We’ve sourced the cleanest ingredients to create a line of clean skin care treatments that leave you feeling your
+							</p>
+							<a href="#">Shop Now</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end hero -->
+
+<section class="best_selling sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Flash Deal</h2>
+			<div id="countdown">
+		      <div class="cd-box">
+		        <p class="numbers days">00</p>
+		        <p class="strings timeRefDays">days</p>
+		      </div>
+		      <div class="cd-box">
+		        <p class="numbers hours">00</p>
+		        <p class="strings timeRefHours">hours</p>
+		      </div>
+		      <div class="cd-box">
+		        <p class="numbers minutes">00</p>
+		        <p class="strings timeRefMinutes">minutes</p>
+		      </div>
+		      <div class="cd-box">
+		        <p class="numbers seconds">00</p>
+		        <p class="strings timeRefSeconds">seconds</p>
+		      </div>
+		    </div>
+		    <!-- end #countdown -->
+
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro25.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro26.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro27.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro28.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro29.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro25.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro26.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro27.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end best_selling -->
+
+<section class="categories sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Categories</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="cat_slider">
+			<div class="cat_block"><a href="#"><img src="images/cat1.png"><h2>Women's Fashion</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat2.png"><h2>Men's Fashion</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat3.png"><h2>Phones & Telecom</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat4.png"><h2>Computer, Office & Security</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat5.png"><h2>Jewelry & Watchs</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat6.png"><h2>Furniture</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat7.png"><h2>Bags & Shoes</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat8.png"><h2>Toys , Kids & Babies</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat9.png"><h2>Outdoor Fun & Sports</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat10.png"><h2>Home Improvement & Tools</h2></a></div>
+		    <div class="cat_block"><a href="#"><img src="images/cat11.png"><h2>Beauty, Health & Hair</h2></a></div>
+		</div>
+	</div>
+</section>
+<!-- end Categories -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Featured Products</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product1.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product2.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product3.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product4.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="brands sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Brands</h2>
+		</div>
+		<div class="cat_slider">
+			<div><a href="#"><img src="images/brand1.png"></a></div>
+		    <div><a href="#"><img src="images/brand2.png"></a></div>
+		    <div><a href="#"><img src="images/brand3.png"></a></div>
+		    <div><a href="#"><img src="images/brand4.png"></a></div>
+		    <div><a href="#"><img src="images/brand5.png"></a></div>
+		    <div><a href="#"><img src="images/brand6.png"></a></div>
+		</div>
+	</div>
+</section>
+<!-- end brands -->
+<section class="sec_divider">
+	<img src="images/devider_sec.png">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-5 col-sm-5 col-xs-12 text">
+				<h1>Clean products that deliver better solutions</h1>
+				<p>
+					A healthier you from the inside out. We’ve sourced the cleanest ingredients to create a line of clean skin care treatments that leave you feeling your best
+				</p>
+				<a href="#" class="btn">Shop more</a>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end sec_divider -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Latest Products</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro5.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro6.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro7.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro8.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro9.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro10.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro11.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro12.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="sec_divider">
+	<img src="images/devider_sec2.png">
+	<div class="container">
+		<div class="row" style="left:0">
+			<div class="col-md-5 col-sm-5 col-xs-12 col-md-offset-7 col-sm-offset-7 text" style="padding-left: 15px;">
+				<h1>Clean products that deliver better solutions</h1>
+				<p>
+					A healthier you from the inside out. We’ve sourced the cleanest ingredients to create a line of clean skin care treatments that leave you feeling your best
+				</p>
+				<a href="#" class="btn">Shop more</a>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end sec_divider -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Phones & Telecom</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro17.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro18.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro19.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro20.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro21.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro22.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro23.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro24.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Computer, Office & Security</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro10.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro9.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro30.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro11.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro12.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro22.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro23.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro31.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="sec_divider">
+	<img src="images/devider_sec3.png">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-5 col-sm-5 col-xs-12 text">
+				<h1>Clean products that deliver better solutions</h1>
+				<p>
+					A healthier you from the inside out. We’ve sourced the cleanest ingredients to create a line of clean skin care treatments that leave you feeling your best
+				</p>
+				<a href="#" class="btn">Shop more</a>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end sec_divider -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Women's Fashion</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro13.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro14.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro15.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro16.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Men's Fashion</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro32.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro33.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro34.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro35.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Jewelry & Watchs</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro26.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro25.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro36.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/pro27.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="sec_divider">
+	<img src="images/devider_sec4.png">
+	<div class="container">
+		<div class="row" style="left:0">
+			<div class="col-md-5 col-sm-5 col-xs-12 col-md-offset-7 col-sm-offset-7 text" style="padding-left: 15px;">
+				<h1>Clean products that deliver better solutions</h1>
+				<p>
+					A healthier you from the inside out. We’ve sourced the cleanest ingredients to create a line of clean skin care treatments that leave you feeling your best
+				</p>
+				<a href="#" class="btn">Shop more</a>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end sec_divider -->
+<section class="info">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-3 col-sm-3 col-xs-6">
+				<div class="info_block">
+					<div class="img_container">
+						<img src="images/Delivery.png">
+					</div>
+					<h4>3 Days Free Delivery</h4>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-3 col-xs-6">
+				<div class="info_block">
+					<div class="img_container">
+						<img src="images/Money_back.png">
+					</div>
+					<h4>Money  Back Guarantee</h4>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-3 col-xs-6">
+				<div class="info_block">
+					<div class="img_container">
+						<img src="images/Security.png">
+					</div>
+					<h4>100%  Genuine Product</h4>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-3 col-xs-6">
+				<div class="info_block">
+					<div class="img_container">
+						<img src="images/Payment.png">
+					</div>
+					<h4>Authentic Payment</h4>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end info -->
+<section class="f_products sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Furniture</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product4.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product1.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product3.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<span>New!</span>
+						<div class="img_container">
+							<img src="images/product2.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end f_products -->
+<section class="best_selling sec">
+	<div class="container">
+		<div class="sec_title">
+			<h2>Best Sellings</h2>
+			<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+		</div>
+		<div class="row">
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro25.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro26.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro27.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro28.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro29.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro25.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro26.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-6 col-xs-6">
+				<div class="f_block">
+					<div class="content">
+					  <a href="#">
+						<div class="img_container">
+							<img src="images/pro27.png">
+						</div>
+						<h1>product</h1>
+						<h2>category</h2>
+						<h2>$24.99</h2>
+					  </a>
+					</div>
+					<a href="#" class="btn-block"><i class="fa fa-shopping-cart"></i>Add to cart</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end best_selling -->
+<section class="before_footer">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-4 col-sm-12 col-xs-12">
+				<div class="sec_title">
+					<h2>Best Sellings</h2>
+					<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+				</div>
+				<ul>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro9.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>laptop</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro10.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>laptop</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro11.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>laptop</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+				</ul>
+			</div>
+			<div class="col-md-4 col-sm-12 col-xs-12">
+				<div class="sec_title">
+					<h2>New Arrivals</h2>
+					<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+				</div>
+				<ul>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro37.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>Apple AirPods 2 Charging Case</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro5.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>Bose Headphones 700</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro6.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>Bose Headphones 700</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+				</ul>
+			</div>
+			<div class="col-md-4 col-sm-12 col-xs-12">
+				<div class="sec_title">
+					<h2>Top Rated</h2>
+					<a href="#" class="btn view_btn">view all<span class="fas fa-angle-right"></span></a>
+				</div>
+				<ul>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro19.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>phone</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro20.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>phone</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+					<li>
+						<div class="b_footer_block">
+							<div class="img_container">
+								<img src="images/pro21.png">
+							</div>
+							<div class="content">
+							  	<a href="#"><h1>phone</h1></a>
+								<h2>96.90$</h2>
+							</div>
+							<a href="#" class="btn-block">Add to cart<i class="fa fa-shopping-cart"></i></a>
+						</div>
+						<!-- end b_footer_block -->
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- end before_footer -->
+<section class="top_footer">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-4 col-sm-12 col-xs-12">
+				<img src="images/footer_logo.png">
+				<ul class="icons list-inline">
+					<li><a href="#"><span class="fab fa-facebook-square"></span></a></li>
+					<li><a href="#"><span class="fab fa-twitter"></span></a></li>
+					<li><a href="#"><span class="fab fa-instagram"></span></a></li>
+					<li><a href="#"><span class="fab fa-youtube"></span></a></li>
+					<li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
+				</ul>
+				<h2>DOWNLOAD OUR APP</h2>
+				<div class="d_group">
+					<a href="#"><img src="images/Appstore.png"></a>
+					<a href="#"><img src="images/Google_Play.png"></a>
+				</div>
+			</div>
+			<div class="col-md-3 col-sm-12 col-xs-12">
+				<h3>SPECIAL</h3>
+				<ul>
+					<li><a href="#">Flash Deal</a></li>
+					<li><a href="#">Featured Products</a></li>
+					<li><a href="#">Latest Products</a></li>
+					<li><a href="#">Top Rated Products</a></li>
+					<li><a href="#">All Brands</a></li>
+					<li><a href="#">All Categories</a></li>
+				</ul>
+			</div>
+			<div class="col-md-3 col-sm-12 col-xs-12">
+				<h3>account & shippning info</h3>
+				<ul>
+					<li><a href="#">Profile Info</a></li>
+					<li><a href="#">Wish List</a></li>
+					<li><a href="#">Track Order</a></li>
+					<li><a href="#">Address</a></li>
+					<li><a href="#">Support Ticket</a></li>
+				</ul>
+			</div>
+			<div class="col-md-2 col-sm-12 col-xs-12">
+				<h3>about us</h3>
+				<ul>
+					<li><a href="#">About Company</a></li>
+					<li><a href="#">faq</a></li>
+					<li><a href="#">Terms & Corditions</a></li>
+					<li><a href="#">Privacy Policy</a></li>
+					<li><a href="#">Contact Us</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="footer_bottom">
+		<div class="container">
+			<ul class="list-inline">
+				<li>© 2022 sixvalley All rights reserved.</li>
+				<li>info@sixvalley.io</li>
+				<li>879-332-9375</li>
+				<li>456 Hagenes Gardens Suite 808</li>
+				<li>
+					<img src="images/Payment-Visa.png">
+					<img src="images/Payment-Visa1.png">
+					<img src="images/Payment-Visa2.png">
+					<img src="images/Payment-Visa3.png">
+				</li>
+			</ul>
+		</div>
+	</div>
+</section>
+<!-- end top_footer -->
+<footer>
+	<div class="container">
+		<div class="copyright">
+			<h5>Development By</h5>
+			<img src="images/tqnia_logo.png">
+			<h5>All Right Reseved</h5>
+		</div>
+	</div>
+</footer>
+<!-- end footer -->
+
+<a href="#" class="totop" id="myBtn" onclick="topFunction()"><span class="fas fa-angle-up"></span></a>
+
+
+<script src="js/jquery-3.2.0.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/owl.carousel.min.js"></script>
+<script src="js/wow.min.js"></script>
+<script src="js/lazysizes.min.js"></script>
+<script async src="js/script.js"></script>
+
+</body>
+</html>
